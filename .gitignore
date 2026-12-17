@@ -1,0 +1,18 @@
+# data, checkpoints and outputs
+data/*
+!data/README.md
+data_synthetic/
+quick_test_output/
+models/*
+!models/README.md
+preds/
+results/
+*.h5
+*.mat
+*.pt
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

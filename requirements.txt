@@ -1,0 +1,7 @@
+# Python >= 3.10; install PyTorch for your CUDA version first (https://pytorch.org)
+torch>=2.1
+numpy
+scipy
+h5py
+scikit-learn
+pandas
